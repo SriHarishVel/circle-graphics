@@ -1,0 +1,21 @@
+﻿
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+
+# Debug build
+Debug/
+
+# Intermediate build files
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.tlog
+*.lastbuildstate
+
+# OS files
+Thumbs.db
+.DS_Store
